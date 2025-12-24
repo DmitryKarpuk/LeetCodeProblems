@@ -1,0 +1,11 @@
+C:\Sharp\LeetCodeProblems\LeetCode.Solutions\bin\Debug\net10.0\LeetCode.Solutions.deps.json
+C:\Sharp\LeetCodeProblems\LeetCode.Solutions\bin\Debug\net10.0\LeetCode.Solutions.dll
+C:\Sharp\LeetCodeProblems\LeetCode.Solutions\bin\Debug\net10.0\LeetCode.Solutions.pdb
+C:\Sharp\LeetCodeProblems\LeetCode.Solutions\obj\Debug\net10.0\LeetCode.Solutions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Sharp\LeetCodeProblems\LeetCode.Solutions\obj\Debug\net10.0\LeetCode.Solutions.AssemblyInfoInputs.cache
+C:\Sharp\LeetCodeProblems\LeetCode.Solutions\obj\Debug\net10.0\LeetCode.Solutions.AssemblyInfo.cs
+C:\Sharp\LeetCodeProblems\LeetCode.Solutions\obj\Debug\net10.0\LeetCode.Solutions.csproj.CoreCompileInputs.cache
+C:\Sharp\LeetCodeProblems\LeetCode.Solutions\obj\Debug\net10.0\LeetCode.Solutions.dll
+C:\Sharp\LeetCodeProblems\LeetCode.Solutions\obj\Debug\net10.0\refint\LeetCode.Solutions.dll
+C:\Sharp\LeetCodeProblems\LeetCode.Solutions\obj\Debug\net10.0\LeetCode.Solutions.pdb
+C:\Sharp\LeetCodeProblems\LeetCode.Solutions\obj\Debug\net10.0\ref\LeetCode.Solutions.dll
