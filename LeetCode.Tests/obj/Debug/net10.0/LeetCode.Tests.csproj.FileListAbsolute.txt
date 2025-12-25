@@ -98,3 +98,4 @@ C:\Sharp\LeetCodeProblems\LeetCode.Tests\obj\Debug\net10.0\refint\LeetCode.Tests
 C:\Sharp\LeetCodeProblems\LeetCode.Tests\obj\Debug\net10.0\LeetCode.Tests.pdb
 C:\Sharp\LeetCodeProblems\LeetCode.Tests\obj\Debug\net10.0\LeetCode.Tests.genruntimeconfig.cache
 C:\Sharp\LeetCodeProblems\LeetCode.Tests\obj\Debug\net10.0\ref\LeetCode.Tests.dll
+C:\Sharp\LeetCodeProblems\LeetCode.Tests\obj\Debug\net10.0\LeetCode.Tests.sourcelink.json

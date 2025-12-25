@@ -9,3 +9,4 @@ C:\Sharp\LeetCodeProblems\LeetCode.Solutions\obj\Debug\net10.0\LeetCode.Solution
 C:\Sharp\LeetCodeProblems\LeetCode.Solutions\obj\Debug\net10.0\refint\LeetCode.Solutions.dll
 C:\Sharp\LeetCodeProblems\LeetCode.Solutions\obj\Debug\net10.0\LeetCode.Solutions.pdb
 C:\Sharp\LeetCodeProblems\LeetCode.Solutions\obj\Debug\net10.0\ref\LeetCode.Solutions.dll
+C:\Sharp\LeetCodeProblems\LeetCode.Solutions\obj\Debug\net10.0\LeetCode.Solutions.sourcelink.json
