@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Sharp\\LeetCodeProblems\\LeetCode.Solutions\\LeetCode.Solutions.csproj": {}
+    "c:\\Sharp\\LeetCodeProblems\\LeetCode.Solutions\\LeetCode.Solutions.csproj": {}
   },
   "projects": {
-    "C:\\Sharp\\LeetCodeProblems\\LeetCode.Solutions\\LeetCode.Solutions.csproj": {
+    "c:\\Sharp\\LeetCodeProblems\\LeetCode.Solutions\\LeetCode.Solutions.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Sharp\\LeetCodeProblems\\LeetCode.Solutions\\LeetCode.Solutions.csproj",
+        "projectUniqueName": "c:\\Sharp\\LeetCodeProblems\\LeetCode.Solutions\\LeetCode.Solutions.csproj",
         "projectName": "LeetCode.Solutions",
-        "projectPath": "C:\\Sharp\\LeetCodeProblems\\LeetCode.Solutions\\LeetCode.Solutions.csproj",
+        "projectPath": "c:\\Sharp\\LeetCodeProblems\\LeetCode.Solutions\\LeetCode.Solutions.csproj",
         "packagesPath": "C:\\Users\\Z006XZ2F\\.nuget\\packages\\",
-        "outputPath": "C:\\Sharp\\LeetCodeProblems\\LeetCode.Solutions\\obj\\",
+        "outputPath": "c:\\Sharp\\LeetCodeProblems\\LeetCode.Solutions\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Z006XZ2F\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -59,7 +59,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",

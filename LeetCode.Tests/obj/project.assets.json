@@ -935,11 +935,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Sharp\\LeetCodeProblems\\LeetCode.Tests\\LeetCode.Tests.csproj",
+      "projectUniqueName": "c:\\Sharp\\LeetCodeProblems\\LeetCode.Tests\\LeetCode.Tests.csproj",
       "projectName": "LeetCode.Tests",
-      "projectPath": "C:\\Sharp\\LeetCodeProblems\\LeetCode.Tests\\LeetCode.Tests.csproj",
+      "projectPath": "c:\\Sharp\\LeetCodeProblems\\LeetCode.Tests\\LeetCode.Tests.csproj",
       "packagesPath": "C:\\Users\\Z006XZ2F\\.nuget\\packages\\",
-      "outputPath": "C:\\Sharp\\LeetCodeProblems\\LeetCode.Tests\\obj\\",
+      "outputPath": "c:\\Sharp\\LeetCodeProblems\\LeetCode.Tests\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Z006XZ2F\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -954,8 +954,8 @@
         "net10.0": {
           "targetAlias": "net10.0",
           "projectReferences": {
-            "C:\\Sharp\\LeetCodeProblems\\LeetCode.Solutions\\LeetCode.Solutions.csproj": {
-              "projectPath": "C:\\Sharp\\LeetCodeProblems\\LeetCode.Solutions\\LeetCode.Solutions.csproj"
+            "c:\\Sharp\\LeetCodeProblems\\LeetCode.Solutions\\LeetCode.Solutions.csproj": {
+              "projectPath": "c:\\Sharp\\LeetCodeProblems\\LeetCode.Solutions\\LeetCode.Solutions.csproj"
             }
           }
         }
@@ -1009,7 +1009,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",

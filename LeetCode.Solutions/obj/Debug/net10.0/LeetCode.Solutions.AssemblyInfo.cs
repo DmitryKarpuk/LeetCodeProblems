@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LeetCode.Solutions")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+21e399bcb82d3a2449b907d7e8cec8b3f65cfb73")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cdc45a15f7f689fcaccabc774145bf9725431ebf")]
 [assembly: System.Reflection.AssemblyProductAttribute("LeetCode.Solutions")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LeetCode.Solutions")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

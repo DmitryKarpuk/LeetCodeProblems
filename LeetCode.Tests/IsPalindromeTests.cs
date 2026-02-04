@@ -17,5 +17,4 @@ public class IsPalindromeTests
         var result = IsPalindrome.Solve(number);
         Assert.Equal(expected, result);
     }
-
 }
