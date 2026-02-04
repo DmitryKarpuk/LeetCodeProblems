@@ -4,24 +4,30 @@ namespace LeetCode.Solutions;
 
 public class LongestCommonPrefix
 {
-    public string Solve(string[] strs)
+    public static string Solve(string[] strs)
     {
         var builder = new StringBuilder(); 
-        for(int i = 0; i < strs[0].Length; i++)
+        try
         {
-            char symbol = default;
-            foreach(string word in strs)
+            for(int i = 0; i < strs[0].Length; i++)
             {
-                if (symbol == '\0') 
+                char symbol = default;
+                foreach(string word in strs)
                 {
-                    symbol = word[i];
-                    continue;
+                    if (symbol == '\0') 
+                    {
+                        symbol = word[i];
+                        continue;
+                    }
+                    if (symbol != word[i]) return builder.ToString();
                 }
-                if (symbol != word[i]) return builder.ToString();
+                builder.Append(symbol);
             }
-            builder.Append(symbol);
+        }
+        catch (IndexOutOfRangeException)
+        {
+            return builder.ToString();
         }
         return builder.ToString();
     }
 }
-// flower flow flight
