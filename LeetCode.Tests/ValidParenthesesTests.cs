@@ -9,7 +9,9 @@ public class ValidParenthesesTests
     [Theory]
     [InlineData("()", true)]
     [InlineData("{)", false)]
-
+    [InlineData("()[]{}", true)]
+    [InlineData("([])", true)]
+    [InlineData("([)]", false)]
     public void SimpleTests(string data, bool expected)
     {
         var result = ValidParentheses.Solve(data);
