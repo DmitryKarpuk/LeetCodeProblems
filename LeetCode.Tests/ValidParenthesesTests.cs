@@ -12,10 +12,12 @@ public class ValidParenthesesTests
     [InlineData("()[]{}", true)]
     [InlineData("([])", true)]
     [InlineData("([)]", false)]
+    [InlineData("]", false)]
+    [InlineData("(){}}{", false)]
+    [InlineData(")(){}", false)]
     public void SimpleTests(string data, bool expected)
     {
         var result = ValidParentheses.Solve(data);
         Assert.Equal(expected, result);
     }
-
 }

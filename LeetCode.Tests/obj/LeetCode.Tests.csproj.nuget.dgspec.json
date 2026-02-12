@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "c:\\Sharp\\LeetCodeProblems\\LeetCode.Tests\\LeetCode.Tests.csproj": {}
+    "C:\\Sharp\\LeetCodeProblems\\LeetCode.Tests\\LeetCode.Tests.csproj": {}
   },
   "projects": {
-    "c:\\Sharp\\LeetCodeProblems\\LeetCode.Solutions\\LeetCode.Solutions.csproj": {
+    "C:\\Sharp\\LeetCodeProblems\\LeetCode.Solutions\\LeetCode.Solutions.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "c:\\Sharp\\LeetCodeProblems\\LeetCode.Solutions\\LeetCode.Solutions.csproj",
+        "projectUniqueName": "C:\\Sharp\\LeetCodeProblems\\LeetCode.Solutions\\LeetCode.Solutions.csproj",
         "projectName": "LeetCode.Solutions",
-        "projectPath": "c:\\Sharp\\LeetCodeProblems\\LeetCode.Solutions\\LeetCode.Solutions.csproj",
+        "projectPath": "C:\\Sharp\\LeetCodeProblems\\LeetCode.Solutions\\LeetCode.Solutions.csproj",
         "packagesPath": "C:\\Users\\Z006XZ2F\\.nuget\\packages\\",
-        "outputPath": "c:\\Sharp\\LeetCodeProblems\\LeetCode.Solutions\\obj\\",
+        "outputPath": "C:\\Sharp\\LeetCodeProblems\\LeetCode.Solutions\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Z006XZ2F\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -337,14 +337,14 @@
         }
       }
     },
-    "c:\\Sharp\\LeetCodeProblems\\LeetCode.Tests\\LeetCode.Tests.csproj": {
+    "C:\\Sharp\\LeetCodeProblems\\LeetCode.Tests\\LeetCode.Tests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "c:\\Sharp\\LeetCodeProblems\\LeetCode.Tests\\LeetCode.Tests.csproj",
+        "projectUniqueName": "C:\\Sharp\\LeetCodeProblems\\LeetCode.Tests\\LeetCode.Tests.csproj",
         "projectName": "LeetCode.Tests",
-        "projectPath": "c:\\Sharp\\LeetCodeProblems\\LeetCode.Tests\\LeetCode.Tests.csproj",
+        "projectPath": "C:\\Sharp\\LeetCodeProblems\\LeetCode.Tests\\LeetCode.Tests.csproj",
         "packagesPath": "C:\\Users\\Z006XZ2F\\.nuget\\packages\\",
-        "outputPath": "c:\\Sharp\\LeetCodeProblems\\LeetCode.Tests\\obj\\",
+        "outputPath": "C:\\Sharp\\LeetCodeProblems\\LeetCode.Tests\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Z006XZ2F\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -359,8 +359,8 @@
           "net10.0": {
             "targetAlias": "net10.0",
             "projectReferences": {
-              "c:\\Sharp\\LeetCodeProblems\\LeetCode.Solutions\\LeetCode.Solutions.csproj": {
-                "projectPath": "c:\\Sharp\\LeetCodeProblems\\LeetCode.Solutions\\LeetCode.Solutions.csproj"
+              "C:\\Sharp\\LeetCodeProblems\\LeetCode.Solutions\\LeetCode.Solutions.csproj": {
+                "projectPath": "C:\\Sharp\\LeetCodeProblems\\LeetCode.Solutions\\LeetCode.Solutions.csproj"
               }
             }
           }

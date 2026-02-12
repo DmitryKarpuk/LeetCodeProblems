@@ -6,20 +6,25 @@ public class ValidParentheses
 {
     public static bool Solve(string s)
     {
-        var openBraces = new char[] {'{', '(', '['};
-        var closeBraces = new char[] {'}', ')', ']'};
+        int closedBracesCount = 0;
         var stack = new Stack<char>();
         foreach(char brace in s)
         {
-            if (openBraces.Contains(brace)) stack.Push(brace);
-            if (closeBraces.Contains(brace) && stack.Count > 0)
+            if (stack.Count > 0)
             {
-                if(brace == '}' && stack.Peek() == '{') stack.Pop();
-                if(brace == ')' && stack.Peek() == '(') stack.Pop();
-                if(brace == ']' && stack.Peek() == '[') stack.Pop();
+                char top =  stack.Peek();
+                if((brace == '}' && top == '{') ||
+                    (brace == ')' && top == '(') ||
+                    (brace == ']' && top == '['))
+                {
+                    stack.Pop();
+                    closedBracesCount ++;
+                    continue;
+                }
             }
+            stack.Push(brace);
         }
-        return stack.Count == 0 ? true : false;
+        return closedBracesCount != 0 && stack.Count == 0 ? true : false;
     }
 
 }
