@@ -16,7 +16,7 @@ public class ValidParentheses
             {
                 if(brace == '}' && stack.Peek() == '{') stack.Pop();
                 if(brace == ')' && stack.Peek() == '(') stack.Pop();
-                if(brace == '[' && stack.Peek() == ']') stack.Pop();
+                if(brace == ']' && stack.Peek() == '[') stack.Pop();
             }
         }
         return stack.Count == 0 ? true : false;
